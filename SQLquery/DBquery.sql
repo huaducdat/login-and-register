@@ -1,0 +1,18 @@
+CREATE DATABASE
+IF NOT EXISTS user_management CHARACTER
+SET utf8mb4
+COLLATE utf8mb4_unicode_ci;
+USE
+    user_management;
+CREATE TABLE users
+(
+    id INT
+    AUTO_INCREMENT PRIMARY KEY,
+    username VARCHAR
+    (50) NOT NULL UNIQUE,
+    email VARCHAR
+    (100) NOT NULL UNIQUE,
+    PASSWORD VARCHAR
+    (255) NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
